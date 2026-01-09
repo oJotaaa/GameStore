@@ -1,0 +1,31 @@
+GET http://localhost:5187/games
+
+###
+
+POST http://localhost:5187/games
+Content-Type: application/json
+
+{
+    "name": "",
+    "genreId": 1,
+    "price": -50.00,
+    "releaseDate": "2024-01-01"
+}
+
+###
+PUT http://localhost:5187/games/3
+Content-Type: application/json
+
+{
+    "name": "Street Fighter II",
+    "genreId": 1,
+    "price": -9.99,
+    "releaseDate": "1991-02-01"
+}
+
+###
+DELETE http://localhost:5187/games/9
+Content-Type: application/json
+
+###
+GET http://localhost:5187/genres

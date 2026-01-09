@@ -1,0 +1,15 @@
+# Ignorar pastas de build (em qualquer subpasta)
+bin/
+obj/
+
+# Ignorar configurações locais do VS Code
+.vscode/
+
+# Ignorar banco de dados SQLite local
+*.db
+*.db-shm
+*.db-wal
+
+# Ignorar arquivos de cache e user settings
+*.user
+.DS_Store
